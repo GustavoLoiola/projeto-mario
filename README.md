@@ -48,7 +48,7 @@ O objetivo do projeto é praticar **front-end**, organização de arquivos e uso
 ## 📸 Preview
 
 ![versão mobile](<Imagem do WhatsApp de 2025-12-14 à(s) 23.45.13_ec362771.jpg>)
-![versão desktop](<Captura de tela 2025-11-05 154729-1.png>)
+![versão desktop](<Imagem do WhatsApp de 2025-12-14 à(s) 23.48.34_9571a784-1.jpg>)
 ---
 
 ## 🧠 Aprendizados
