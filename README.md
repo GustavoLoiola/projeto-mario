@@ -1,4 +1,4 @@
-# projeto-mario
+midia# projeto-mario
 # 🎮 Super Mario Galaxy — Site Temático
 
 Projeto de site temático inspirado em **Super Mario Galaxy**, desenvolvido com **HTML, CSS e JavaScript**, focado em layout moderno, animações suaves e experiência imersiva.
@@ -47,7 +47,7 @@ O objetivo do projeto é praticar **front-end**, organização de arquivos e uso
 
 ## 📸 Preview
 
-![versão mobile](<Imagem do WhatsApp de 2025-12-14 à(s) 23.45.13_ec362771.jpg>)
+![versão mobile](</midia/projeto_mario_celular_print.png>)
 ![versão desktop](<Imagem do WhatsApp de 2025-12-14 à(s) 23.48.34_9571a784-1.jpg>)
 ---
 
